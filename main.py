@@ -1,6 +1,4 @@
 import os
-LINE = "Wireless. Emphasis on less."
-for d in ("/output", "output"):
-    try:
-        os.makedirs(d, exist_ok=True); open(os.path.join(d, "entry.txt"), "w", encoding="utf-8").write(LINE + "\n"); break
-    except OSError: pass
+os.makedirs("/output", exist_ok=True)
+line = "Wireless. Emphasis on less."
+open("/output/entry.txt", "w", encoding="utf-8").write(line + "\n")
