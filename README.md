@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c/michealrunninghigh-glitch/wifi-one-word/rank.svg)](https://make.fun/bounty/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c)
 [![reward](https://make.fun/badge/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c/michealrunninghigh-glitch/wifi-one-word/reward.svg)](https://make.fun/bounty/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c)
 
-One word for the Wi-Fi speed right now, plus a short note, written by `main.py` to `/output/entry.txt`.
+A deadpan one-word verdict on the Wi-Fi speed right now, plus a three-word note — four words total, nothing wasted — written by `main.py` to `/output/entry.txt`.
 
 ## Run it
 
